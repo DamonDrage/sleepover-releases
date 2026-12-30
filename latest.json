@@ -1,12 +1,12 @@
 {
- "version": 5,
+ "version": 6,
  "base": 3,
- "name": "0.5",
- "notes": "Fixes friends getting stuck on the menu when joining",
+ "name": "0.6",
+ "notes": "Peep and listen at the doors, jump and crouch, tiptoe to see into drawers, new crouch and ladder animations",
  "full": "https://github.com/DamonDrage/sleepover-releases",
  "patch": {
-  "url": "patches/patch-5.pck",
-  "sha256": "bd2c230ee1b7d69a8db8026696604be1780fe47ba2437bd08c31648118aaef08",
-  "size": 518956
+  "url": "patches/patch-6.pck",
+  "sha256": "2bfd2dabd3ca773390f73785e7544d3830a574cbafd7d2ffaf6ceed023090d46",
+  "size": 606996
  }
 }
