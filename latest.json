@@ -1,12 +1,12 @@
 {
- "version": 9,
+ "version": 10,
  "base": 3,
- "name": "0.8",
- "notes": "Ready up in the lobby, ghosts see in the dark and drift through doors, and a voodoo doll that brings a dead friend back.",
+ "name": "0.9",
+ "notes": "Abilities on Q, a mannequin that moves unseen, the Mother and her children, an altar you should not pray at, nights that never end, bigger and more varied houses, new hats and materials.",
  "full": "https://github.com/DamonDrage/sleepover-releases",
  "patch": {
-  "url": "patches/patch-9.pck",
-  "sha256": "9e70cbe372398216147a481e0c8192a0853ffc986fac3ed8b7a185352c5f3c27",
-  "size": 1038752
+  "url": "patches/patch-10.pck",
+  "sha256": "ea53f8c97704952ac0c311645735d685d0fb80b4a65489b971c0442ecee6ffb7",
+  "size": 1602520
  }
 }
