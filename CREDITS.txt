@@ -1,0 +1,12 @@
+# Assets
+All free to use. CC-BY items must keep this credit if you publish the game.
+- Furniture and surface textures: Poly Haven (CC0) - polyhaven.com
+- Visitor: "Thin Zombie" by dogchicken, OpenGameArt (CC-BY 3.0) - opengameart.org/content/thin-zombie-awake-zombie-asset
+- Peeper/crawler: "Night Demon" by nubux, OpenGameArt (CC-BY 3.0) - opengameart.org/content/night-demon
+- Pale Lady: "Ghost Lady model" by Kabrolkin, OpenGameArt (CC-BY 4.0) - opengameart.org/content/ghost-lady-model-untextured
+- Sootmouth: "Mobile ready zombie" by Lucian Pavel, OpenGameArt (CC0), rigged here to a Mixamo skeleton
+- Dolly: "Man Cover" by plaggy, OpenGameArt (CC0)
+- Kids: Mixamo X Bot character and clips (Adobe Mixamo; fine inside a game, don't redistribute the raw files)
+- Limp: Mixamo "Walking To Dying"
+- Sounds: OpenGameArt CC0 packs (rubberduck, qubodup, Fantozzi and others), plus generated effects
+- Engine: Godot 4.8 (MIT)

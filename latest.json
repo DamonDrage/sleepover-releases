@@ -1,0 +1,12 @@
+{
+ "version": 4,
+ "base": 3,
+ "name": "0.4",
+ "notes": "Lobby outfits, draggable drawers, music box, windows you hold shut, attic mirror, speaker and mic pickers",
+ "full": "https://github.com/DamonDrage/sleepover-releases",
+ "patch": {
+  "url": "patches/patch-4.pck",
+  "sha256": "d9719266ccd301765922259699dd0c8eacfa4fd919d03b06b11bf4736360a02d",
+  "size": 518172
+ }
+}
