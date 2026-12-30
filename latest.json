@@ -1,12 +1,12 @@
 {
- "version": 10,
+ "version": 11,
  "base": 3,
- "name": "0.9",
- "notes": "Abilities on Q, a mannequin that moves unseen, the Mother and her children, an altar you should not pray at, nights that never end, bigger and more varied houses, new hats and materials.",
+ "name": "0.9.1",
+ "notes": "The possessed can no longer see everyone: Q sends out a sonar instead. Friends show what they are holding. Flickering floors, pictures and drawers fixed. Hats and materials in rarity order.",
  "full": "https://github.com/DamonDrage/sleepover-releases",
  "patch": {
-  "url": "patches/patch-10.pck",
-  "sha256": "ea53f8c97704952ac0c311645735d685d0fb80b4a65489b971c0442ecee6ffb7",
-  "size": 1602520
+  "url": "patches/patch-11.pck",
+  "sha256": "fcace740eef34f3ef780ef8a905e3264cd9c908c4d956389f7d1c14bf78aa76d",
+  "size": 1630772
  }
 }
