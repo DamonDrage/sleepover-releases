@@ -9,4 +9,5 @@ All free to use. CC-BY items must keep this credit if you publish the game.
 - Kids: Mixamo X Bot character and clips (Adobe Mixamo; fine inside a game, don't redistribute the raw files)
 - Limp: Mixamo "Walking To Dying"
 - Sounds: OpenGameArt CC0 packs (rubberduck, qubodup, Fantozzi and others), plus generated effects
+- Card, perk and slot machine icons: Noto Emoji by Google (images under Apache License 2.0) - github.com/googlefonts/noto-emoji
 - Engine: Godot 4.8 (MIT)

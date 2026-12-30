@@ -1,12 +1,12 @@
 {
- "version": 6,
+ "version": 7,
  "base": 3,
- "name": "0.6",
- "notes": "Peep and listen at the doors, jump and crouch, tiptoe to see into drawers, new crouch and ladder animations",
+ "name": "0.7",
+ "notes": "Random monsters each night, perks, coins, an attic slot machine, new items and body effects. The game no longer tells you which door he is at.",
  "full": "https://github.com/DamonDrage/sleepover-releases",
  "patch": {
-  "url": "patches/patch-6.pck",
-  "sha256": "2bfd2dabd3ca773390f73785e7544d3830a574cbafd7d2ffaf6ceed023090d46",
-  "size": 606996
+  "url": "patches/patch-7.pck",
+  "sha256": "1aedaae5291b238d88cc6eb74316e4421785742e11a14de0fe2b5a2b705cd321",
+  "size": 985592
  }
 }
