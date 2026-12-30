@@ -1,12 +1,12 @@
 {
- "version": 7,
+ "version": 9,
  "base": 3,
- "name": "0.7",
- "notes": "Random monsters each night, perks, coins, an attic slot machine, new items and body effects. The game no longer tells you which door he is at.",
+ "name": "0.8",
+ "notes": "Ready up in the lobby, ghosts see in the dark and drift through doors, and a voodoo doll that brings a dead friend back.",
  "full": "https://github.com/DamonDrage/sleepover-releases",
  "patch": {
-  "url": "patches/patch-7.pck",
-  "sha256": "1aedaae5291b238d88cc6eb74316e4421785742e11a14de0fe2b5a2b705cd321",
-  "size": 985592
+  "url": "patches/patch-9.pck",
+  "sha256": "9e70cbe372398216147a481e0c8192a0853ffc986fac3ed8b7a185352c5f3c27",
+  "size": 1038752
  }
 }
