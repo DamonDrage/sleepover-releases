@@ -1,12 +1,12 @@
 {
- "version": 11,
+ "version": 12,
  "base": 3,
- "name": "0.9.1",
- "notes": "The possessed can no longer see everyone: Q sends out a sonar instead. Friends show what they are holding. Flickering floors, pictures and drawers fixed. Hats and materials in rarity order.",
+ "name": "0.9.2",
+ "notes": "Altar candles: light them all to become a demon on your friends' side and kill a monster for the rest of the night. Rejoin after losing connection. The Mother's children: carry them to a window and throw them out before they scream. Difficulty setting for the host.",
  "full": "https://github.com/DamonDrage/sleepover-releases",
  "patch": {
-  "url": "patches/patch-11.pck",
-  "sha256": "fcace740eef34f3ef780ef8a905e3264cd9c908c4d956389f7d1c14bf78aa76d",
-  "size": 1630772
+  "url": "patches/patch-12.pck",
+  "sha256": "96569802ea7a5301ce2f35cb138dd3719b690011c3487529ad08f067c1934486",
+  "size": 1674052
  }
 }
